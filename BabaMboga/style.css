@@ -1,0 +1,107 @@
+/* global style - inheritance starts here*/
+body {
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin: 0;
+    background-color: #F5E5AB;
+}
+
+/* id selector */
+#main-header{
+    background-color:green;
+    color:white;
+    text-align:center;
+    padding: 20px;
+}
+
+/* class sector */
+.navbar{
+    background-color: black;
+}
+
+/* descendant selector */
+.navbar ul {
+    list-style:none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 20px;
+
+}
+
+.navbar a{
+    text-decoration: none;
+    color: white;
+    padding: 15px;
+}
+
+/* hover effect with pseudo class */
+.navbar a:hover {
+    background-color: grey;
+}
+
+.hero{
+    text-align: center;
+    padding: 50px;
+    background-color: lightgreen;
+    
+}
+
+/* floats */
+.float-box{
+    float: left;
+    width: 25%;
+    padding: 20px;
+    text-align: center;
+    background-color: white;
+    margin: 1.5%;
+}
+
+.float-section{
+    overflow:auto;
+    padding: 20px;
+    
+}
+
+/* grid */
+.grid-section{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    padding: 20px;
+}
+
+.grid-item{
+    padding:20px;
+    text-align: center;
+    background-color: white;
+    
+    
+}
+
+/* footer */
+#main-footer{
+    text-align: center;
+    background-color: black;
+    padding: 10px;
+    position: relative;
+    color: white;
+    margin-top: 50px;
+
+}
+
+
+/* responsive design */
+@media(max-width: 768px){
+    .float-box{
+        width: 100%;
+        float: none;
+    }
+
+    .grid-section{
+        grid-template-columns: 1fr;
+    }
+
+    .navbar ul{
+        flex-direction: column;
+    }
+}
